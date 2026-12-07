@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>crcrewso</title>
+  <meta name="description" content="crcrewso: medical physics software and projects.">
+  <style>
+    /* One file, so the site is a single upload to Fastmail. Light and dark follow the system's setting. */
+    :root {
+      --bg: #ffffff; --fg: #1b1f24; --muted: #57606a; --line: #d0d7de; --card: #f6f8fa;
+      --accent: #0b6bcb; --accent-fg: #ffffff; --hero: #eef4fb;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.55; color: var(--fg); background: var(--bg);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9da7b1; --line: #30363d; --card: #161b22;
+        --accent: #4c9be8; --accent-fg: #0d1117; --hero: #111a26; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .wrap { max-width: 56rem; margin: 0 auto; padding: 0 1.25rem; }
+    a { color: var(--accent); }
+    .hero { background: var(--hero); border-bottom: 1px solid var(--line); padding: 3rem 0 2.25rem; }
+    h1 { font-size: clamp(2rem, 4vw, 2.75rem); margin: 0 0 0.5rem; letter-spacing: -0.01em; }
+    .lede { font-size: 1.15rem; max-width: 44rem; margin: 0 0 1.25rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0; }
+    .button { display: inline-block; padding: 0.55rem 1.1rem; border: 1px solid var(--line); border-radius: 6px;
+      text-decoration: none; color: var(--fg); background: var(--bg); font-weight: 600; }
+    .button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+    .button:focus-visible, .cards a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    section { padding: 2.25rem 0 0.5rem; }
+    h2 { font-size: 1.45rem; margin: 0 0 1rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; }
+    .cards a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+      padding: 1rem 1.1rem; color: var(--fg); text-decoration: none; }
+    .cards a:hover { border-color: var(--accent); }
+    .cards strong { display: block; color: var(--accent); font-size: 1.1rem; margin-bottom: 0.3rem; }
+    .cards span { display: block; }
+    footer { border-top: 1px solid var(--line); margin-top: 2.5rem; padding: 1.5rem 0 2rem; color: var(--muted); font-size: 0.95rem; }
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>crcrewso</h1>
+      <p class="lede">Medical physics software: tools for treatment planning system commissioning, dose comparison and
+        linac QA.</p>
+      <p class="actions">
+        <a class="button primary" href="https://github.crcrewso.ca/">Projects</a>
+        <a class="button" href="https://github.com/crcrewso">GitHub</a>
+      </p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>Projects</h2>
+      <div class="cards">
+        <a href="https://github.crcrewso.ca/DicomStrictCompare/">
+          <strong>DicomStrictCompare</strong>
+          <span>Compare RT Dose files and water-tank scans in batches, for treatment planning system commissioning
+            and upgrades.</span>
+        </a>
+        <a href="https://github.com/medphys-canada/FauxPID">
+          <strong>FauxPID</strong>
+          <span>Synthetic EPID images for validating image analysis software.</span>
+        </a>
+        <a href="https://github.crcrewso.ca/Py142/">
+          <strong>Py142</strong>
+          <span>Batch comparison of dose and profile data following TG-53, TG-142 and NCS-33.</span>
+        </a>
+      </div>
+    </section>
+    <section>
+      <h2>Elsewhere</h2>
+      <div class="cards">
+        <a href="https://github.com/crcrewso?tab=repositories">
+          <strong>All repositories</strong>
+          <span>Everything on GitHub, including smaller tools for Eclipse scripting and EGSnrc.</span>
+        </a>
+        <a href="https://github.com/medphys-canada">
+          <strong>medphys-canada</strong>
+          <span>The GitHub organization for shared medical physics projects.</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>crcrewso.ca</p>
+    </div>
+  </footer>
+</body>
+</html>
